@@ -1,1 +1,18 @@
+# Source Code (ซ่อนเพื่อความปลอดภัย)
+*.py
+*.yaml
+server.py
+color_doc.py
+black_and_white_html.py
+
+# AI & Data
+dataset/
+fonts/
+faster_rcnn_R_50_FPN_3x.yaml
+forensic_analysis_data/
+
+# System & Cache
 node_modules/
+package-lock.json
+__pycache__/
+.DS_Store
